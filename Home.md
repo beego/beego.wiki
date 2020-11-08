@@ -1,15 +1,8 @@
-beego tutorial
+# When do you release a new version?
 
-1. Hello, World! (this article)
-2. Templates
-3. Web Forms
-4. Database
-5. User Logins
-6. Profile Page And Avatars
-7. Unit Testing
-8. Followers, Contacts And Friends
-9. Pagination
-10. Full Text Search
-11. Email Support
-12. Facelift
-13. Dates and Times
+Now, we plan to release a minor version every two months. For example, v1.12.3 was released in Nov, so the next version will be released on Jan.
+
+For 1.x, we won't add more features but we will accept PR that fixes some BUG or do some simple enhancement.
+For 2.x, we follow the rule that releases a minor version every two months.
+
+In our opinion, a predictable and stable release plan makes users feeling better.
