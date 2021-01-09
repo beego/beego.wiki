@@ -1,8 +1,44 @@
-# RoadMap
+## Target
 
-[RoadMap Project](https://github.com/astaxie/beego/projects/4)
+The target is to be the simplest enterprise application framework.
 
-## Admin Service
-1. Support multiple servers
-2. Building a new admin web that shows data from all instances. For example, when you deploy beego application on several computers, it collects info from all instances.
-3. Change admin service to return json data, so that users are able to use those data to do some analysis. 
+We are focusing on:
+- Development efficiency
+- Testablility
+- Scalability
+- Obserability
+
+
+## What we do?
+
+### Create application
+
+- [ ] Bee support create application by using template
+- [ ] Bee generate mock data when create application. For example, when I create application with API GetUser, Bee need to auto generate the mock data, so that I could get mock response
+- [ ] Bee create pre-commit githook, it runs golint or other commands
+- [ ] Bee generate configure example file, which include all Beego's configuration
+- [ ] Bee generate sample configure files and code to help to integrate middleware
+    - [ ] prometheus
+    - [ ] zipkin
+    - [ ] jaguar
+
+### Develop
+- [ ] Beego support more remote config center
+    - [x] etcd
+    - [ ] [Apollo](https://github.com/ctripcorp/apollo)
+
+- [ ] Distributed cron task
+- [ ] Easy API for create task [4429](https://github.com/beego/beego/issues/4429)
+
+
+### Unit test
+- [ ] Provide mock feature for all Beego's modules.
+    - [ ] httplib
+    - [ ] ORM
+    - [ ] web
+    - [ ] cache
+
+### Deployment
+
+### SRE
+- [ ] Support opentelemetry
