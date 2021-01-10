@@ -21,6 +21,7 @@ We are focusing on:
     - [ ] prometheus
     - [ ] zipkin
     - [ ] jaguar
+- [ ] Bee generate API from swagger files.
 
 ### Develop
 - [ ] Beego support more remote config center
@@ -29,7 +30,7 @@ We are focusing on:
 
 - [ ] Distributed cron task
 - [ ] Easy API for create task [4429](https://github.com/beego/beego/issues/4429)
-
+- [ ] Timeout when schedule task. [4430](https://github.com/beego/beego/issues/4430)
 
 ### Unit test
 - [ ] Provide mock feature for all Beego's modules.
