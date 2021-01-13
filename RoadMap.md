@@ -31,6 +31,11 @@ We are focusing on:
 - [ ] Distributed cron task
 - [ ] Easy API for create task [4429](https://github.com/beego/beego/issues/4429)
 - [ ] Timeout when schedule task. [4430](https://github.com/beego/beego/issues/4430)
+- [ ] client support in httplib module
+- [ ] Bee generate httplib client based on interface definition
+- [ ] validation module return error code if value is invalid.
+
+
 
 ### Unit test
 - [ ] Provide mock feature for all Beego's modules.
