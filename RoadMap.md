@@ -32,9 +32,11 @@ We are focusing on:
 - [ ] Easy API for create task [4429](https://github.com/beego/beego/issues/4429)
 - [ ] Timeout when schedule task. [4430](https://github.com/beego/beego/issues/4430)
 
+#### RESTful-based microservice
 - [ ] client support in httplib module
 - [ ] Bee generate httplib client based on interface definition
 - [ ] Bee generate httplib client based on swagger definition
+
 
 - [ ] validation module return error code if value is invalid.
 
