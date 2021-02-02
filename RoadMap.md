@@ -40,7 +40,8 @@ We are focusing on:
 
 - [ ] validation module return error code if value is invalid.
 
-
+#### Web service governance
+- [ ] Rate limit filter
 
 ### Unit test
 - [ ] Provide mock feature for all Beego's modules.
