@@ -50,6 +50,13 @@ We are focusing on:
     - [ ] web
     - [ ] cache
 
+### Code Quality
+- [ ] Fix Sonar problem
+- [ ] Improve code coverage to 80%
+    - [ ] 60%
+    - [ ] 70%
+- [ ] Remove all `goto` statement
+
 ### Deployment
 
 ### SRE
